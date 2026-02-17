@@ -1,0 +1,67 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI;}
+body{background:#0b0b0b;color:#fff}
+
+header{
+display:flex;justify-content:space-between;
+padding:20px 60px;
+background:rgba(0,0,0,.9);
+position:fixed;width:100%;z-index:1000}
+
+.logo{color:gold;font-size:28px;font-weight:bold}
+nav a{color:#fff;margin-left:25px;text-decoration:none}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("images/hero.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+padding-left:80px;
+}
+
+
+.hero-text h1{font-size:60px}
+.hero-text button{
+padding:15px 30px;
+background:gold;border:none;font-weight:bold}
+
+.filter{
+padding:40px;text-align:center;background:#111}
+
+.filter select{
+padding:10px 20px;margin:10px}
+
+.cars{padding:80px}
+.car-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px}
+
+.car-card{
+background:#111;border-radius:12px;
+overflow:hidden;transition:.4s}
+
+.car-card:hover{transform:scale(1.05)}
+.car-card img{width:100%;height:200px;object-fit:cover}
+.car-card h3{padding:15px}
+.car-card p{padding:0 15px;color:gold}
+.car-card button{
+margin:15px;background:gold;border:none;padding:10px}
+
+.contact{
+padding:80px;background:#111;text-align:center}
+.contact form{max-width:500px;margin:auto}
+.contact input,.contact textarea{
+width:100%;margin:10px 0;padding:12px}
+
+.modal{
+display:none;position:fixed;
+top:0;left:0;width:100%;height:100%;
+background:rgba(0,0,0,.8)}
+.modal-content{
+background:#111;padding:30px;
+max-width:400px;margin:100px auto}
+
+footer{text-align:center;padding:20px;background:#000}
+

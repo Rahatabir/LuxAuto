@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxAuto | Luxury Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">LuxAuto</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Drive The Dream</h1>
+        <p>World’s Most Exclusive Luxury Cars</p>
+        <button onclick="scrollToCars()">Explore Collection</button>
+    </div>
+</section>
+
+<!-- FILTER -->
+<section class="filter">
+    <select id="brandFilter" onchange="filterCars()">
+        <option value="all">All Brands</option>
+        <option value="Ferrari">Ferrari</option>
+        <option value="Lamborghini">Lamborghini</option>
+        <option value="Bugatti">Bugatti</option>
+        <option value="Rolls">Rolls Royce</option>
+    </select>
+
+    <select id="priceFilter" onchange="filterCars()">
+        <option value="all">All Prices</option>
+        <option value="200000">Below $200k</option>
+        <option value="500000">Below $500k</option>
+        <option value="1000000">Above $500k</option>
+    </select>
+</section>
+
+<!-- CARS -->
+<section class="cars" id="cars">
+<div class="car-grid">
+
+<div class="car-card Ferrari" data-price="480000">
+    <img src="images/ferary.jfif">
+    <h3>Ferrari SF90</h3>
+    <p>$480,000</p>
+    <button onclick="openModal('Ferrari SF90','480,000','Hybrid Supercar')">Details</button>
+</div>
+
+<div class="car-card Lamborghini" data-price="520000">
+    <img src="images/lambo.jfif">
+    <h3>Lamborghini Aventador</h3>
+    <p>$520,000</p>
+    <button onclick="openModal('Aventador','520,000','V12 Beast')">Details</button>
+</div>
+
+<div class="car-card Bugatti" data-price="3000000">
+    <img src="images/bugati.webp">
+    <h3>Bugatti Chiron</h3>
+    <p>$3,000,000</p>
+    <button onclick="openModal('Chiron','3,000,000','1500HP Hypercar')">Details</button>
+</div>
+
+<div class="car-card Rolls" data-price="450000">
+    <img src="images/rolls.jfif">
+    <h3>Rolls Royce Phantom</h3>
+    <p>$450,000</p>
+    <button onclick="openModal('Phantom','450,000','Ultra Luxury')">Details</button>
+</div>
+
+<div class="car-card Porsche" data-price="210000">
+    <img src="images/porsche.jfif">
+    <h3>Porsche 911</h3>
+    <p>$210,000</p>
+    <button onclick="openModal('911','210,000','Sport Luxury')">Details</button>
+</div>
+
+<div class="car-card McLaren" data-price="310000">
+    <img src="images/mc.avif">
+    <h3>McLaren 720S</h3>
+    <p>$310,000</p>
+    <button onclick="openModal('720S','310,000','Track Beast')">Details</button>
+</div>
+
+<div class="car-card Audi" data-price="200000">
+    <img src="images/audi.avif">
+    <h3>Audi R8</h3>
+    <p>$200,000</p>
+    <button onclick="openModal('R8','200,000','V10 Power')">Details</button>
+</div>
+
+<div class="car-card BMW" data-price="150000">
+    <img src="images/bmw.jpeg">
+    <h3>BMW i8</h3>
+    <p>$150,000</p>
+    <button onclick="openModal('i8','150,000','Hybrid Coupe')">Details</button>
+</div>
+
+<div class="car-card Bentley" data-price="250000">
+    <img src="images/ben.webp">
+    <h3>Bentley Continental GT</h3>
+    <p>$250,000</p>
+    <button onclick="openModal('GT','250,000','British Luxury')">Details</button>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button>Send Message</button>
+    </form>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()">×</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalPrice"></p>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
+<footer>
+    © 2026 LuxAuto | Premium Luxury Cars
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
